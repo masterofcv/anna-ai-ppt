@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tool-dev-ai-ppt"
+version = "0.1.0"
+description = "Executa for the ai-ppt Anna App"
+requires-python = ">=3.10"
+
+[project.scripts]
+"tool-dev-ai-ppt" = "ai_ppt_plugin:main"
+
+[tool.setuptools]
+py-modules = ["ai_ppt_plugin"]

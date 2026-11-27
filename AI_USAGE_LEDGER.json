@@ -1,0 +1,64 @@
+{
+  "budgetCU": 200,
+  "calls": [
+    {
+      "id": "environment-single-v1",
+      "purpose": "环保主题单图 SDK、资源读取、预览和 PPTX 验证",
+      "model": "fal-ai/nano-banana-2",
+      "reservedCU": 52,
+      "remainingBefore": 923.41,
+      "startedAt": "2026-11-27T09:30:18.368Z",
+      "result": "success_with_official_host_fetch",
+      "jobId": "ijob_c9fe3c0ab5de493aa9252a80cf55ee84",
+      "state": "succeeded",
+      "actualCU": 52,
+      "remainingAfter": 871.69,
+      "observedBalanceDecreaseCU": 51.72,
+      "finishedAt": "2026-11-27T09:30:44.638Z"
+    },
+    {
+      "id": "main-dual-1",
+      "purpose": "主应用环保双图、资源归档、APS恢复与导出",
+      "model": "fal-ai/nano-banana-2",
+      "reservedCU": 52,
+      "remainingBefore": 871.69,
+      "requestKey": "9c8d71b7498e70bcb73f62c84da36906451694bb899304c7efd943ebfe2efb4e",
+      "startedAt": "2026-11-27T10:01:33.186Z",
+      "result": "succeeded",
+      "jobId": "ijob_ec115d6bd745407ca800a46226ed07b6",
+      "actualCU": 52,
+      "finishedAt": "2026-11-27T10:01:54.615Z"
+    },
+    {
+      "id": "main-dual-2",
+      "purpose": "主应用环保双图、资源归档、APS恢复与导出",
+      "model": "fal-ai/nano-banana-2",
+      "reservedCU": 52,
+      "remainingBefore": 819.96,
+      "requestKey": "762de25ea53c2c845e5dcdb525790cd9ff3dcac3c2852489f9aa09b65892bd21",
+      "startedAt": "2026-11-27T10:02:06.156Z",
+      "result": "succeeded",
+      "jobId": "ijob_e59acc0bd7204d32b9eda0c40a790cf4",
+      "actualCU": 52,
+      "finishedAt": "2026-11-27T10:02:28.782Z"
+    }
+  ],
+  "summary": {
+    "actualCU": 156,
+    "remainingBudgetCU": 44,
+    "newRealLlmCalls": 0,
+    "newRealImageSubmissions": 3,
+    "latestAccountRemainingCU": 768.24,
+    "quotaCheckedAt": "2026-11-27T10:11:17.386Z",
+    "costBasis": "image job billedCostCU; wallet delta differs slightly",
+    "additionalPaidImageCallsStopped": true
+  },
+  "budgetPolicy": {
+    "localLimitEnabled": false,
+    "changedAt": "2026-11-27T10:22:49.875714+00:00",
+    "authorization": "用户明确要求取消费用限制",
+    "historicalBudgetCU": 200,
+    "historicalRemainingCU": 44,
+    "note": "budgetCU与summary内44 CU等数值为先前阶段审计记录，不再作为App调用上限；平台额度仍适用。"
+  }
+}

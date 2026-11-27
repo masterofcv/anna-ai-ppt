@@ -1,0 +1,28 @@
+{
+  "schema": 4,
+  "required_executas": [],
+  "tags": ["ai-ppt"],
+  "ui": {
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html",
+      "external_origins": ["https://5244841125c1e42784f5bda924751be6.r2.cloudflarestorage.com"]
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "ai-ppt",
+        "default": true,
+        "default_size": { "w": 1100, "h": 720 },
+        "min_size": { "w": 320, "h": 240 }
+      }
+    ],
+    "csp_overrides": {},
+    "state_merge": "last_writer_wins"
+  },
+  "dev": {
+    "fixtures": ["fixtures/*.jsonl"],
+    "seed_storage": {},
+    "user_id": 1
+  }
+}

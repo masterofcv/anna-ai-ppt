@@ -1,0 +1,15 @@
+node_modules/
+.npm-cache/
+.uv-cache/
+.uv-tools/
+.uv-bin/
+.playwright-browsers/
+.mock-bundle/
+.real-bundle/
+.image-probe-bundle/
+test-results/
+playwright-report/
+.development-baseline/
+artifacts/
+.anna/
+*.log

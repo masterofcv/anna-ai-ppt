@@ -1,0 +1,43 @@
+{
+  "name": "anna-ai-ppt",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev:ui": "node scripts/dev-ui.mjs",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test tests/domain.test.ts tests/anna-contract.test.ts tests/images.test.ts",
+    "verify:pptx": "node scripts/verify-pptx.mjs",
+    "browser:install": "node scripts/install-browser.mjs",
+    "test:browser": "node scripts/check-composer.mjs",
+    "harness:prepare": "node scripts/harness.mjs prepare",
+    "harness:off": "node scripts/harness.mjs off",
+    "validate:anna": "anna-app validate && anna-app validate --strict",
+    "test:composer": "node scripts/check-composer.mjs",
+    "build:image-probe": "tsc --noEmit && vite build --config vite.image-probe.config.ts",
+    "test:image-probe": "node scripts/verify-image-probe.mjs",
+    "test:images": "node scripts/verify-main-images.mjs"
+  },
+  "dependencies": {
+    "pptxgenjs": "4.0.1",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "@anna-ai/cli": "0.1.68",
+    "@playwright/test": "1.65.1",
+    "@types/node": "24.10.1",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.7"
+  },
+  "overrides": {
+    "pptxgenjs": {
+      "image-size": "2.0.3"
+    }
+  }
+}
